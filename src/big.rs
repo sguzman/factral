@@ -96,6 +96,25 @@ pub fn trial(bytes: &[u8], limit: u64) -> Result<PartialFactorization, &'static 
     })
 }
 
+/// Test an explicit ordered list of distinct proven-small-prime candidates.
+pub fn trial_candidates(bytes: &[u8], candidates: &[u64]) -> Result<PartialFactorization, &'static str> {
+    if bytes.len()>256 || candidates.len()>10000 { return Err("bound exceeded"); }
+    let mut n=Z::bytes(bytes);
+    if n.is(0){return Err("zero has no finite factorization");}
+    let original=n.decimal();
+    let mut factors=Vec::new();
+    let mut seen=std::collections::BTreeSet::new();
+    for &p in candidates {
+        if !(2..=10000).contains(&p) || (2..).take_while(|d| *d<=p / *d).any(|d|p%d==0) || !seen.insert(p){return Err("invalid candidate");}
+        if n.is(1){break;}
+        let mut e=0;
+        while n.divides(p){n.remove(p);e+=1;}
+        if e>0{factors.push((p,e));}
+    }
+    factors.sort_unstable();
+    Ok(PartialFactorization{original,factors,residual:n.decimal(),residual_bits:unsafe{__gmpz_sizeinbase(&n.0,2)},complete:n.is(1)})
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
