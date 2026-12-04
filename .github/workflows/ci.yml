@@ -1,0 +1,31 @@
+name: Factral CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: factral-ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: cachix/install-nix-action@v31
+      - name: Test locked environment
+        run: nix develop --no-update-lock-file -c cargo test --locked
+      - name: Lint
+        run: nix develop --no-update-lock-file -c cargo clippy --locked --all-targets -- -D warnings
+      - name: Small object smoke
+        run: |
+          mkdir -p smoke
+          nix develop --no-update-lock-file -c bash -e -o pipefail -c 'cargo run --locked -- survey fixtures/tiny.xml | tee smoke/xml.txt; cargo run --locked -- survey fixtures/tiny.html | tee smoke/html.txt'
+      - uses: actions/upload-artifact@v4
+        with:
+          name: smoke-results
+          path: smoke/
+          retention-days: 30
