@@ -11,6 +11,8 @@ struct Raw {
 #[link(name = "gmp")]
 extern "C" {
     fn __gmpz_init(x: *mut Raw);
+    fn __gmpz_set_str(x: *mut Raw, s: *const c_char, base: c_int) -> c_int;
+    fn __gmpz_mul(x: *mut Raw, a: *const Raw, b: *const Raw);
     fn __gmpz_clear(x: *mut Raw);
     fn __gmpz_import(x: *mut Raw, count: usize, order: c_int, size: usize, endian: c_int, nails: usize, data: *const c_void);
     fn __gmpz_set_ui(x: *mut Raw, n: c_ulong);
@@ -113,6 +115,24 @@ pub fn trial_candidates(bytes: &[u8], candidates: &[u64]) -> Result<PartialFacto
     }
     factors.sort_unstable();
     Ok(PartialFactorization{original,factors,residual:n.decimal(),residual_bits:unsafe{__gmpz_sizeinbase(&n.0,2)},complete:n.is(1)})
+}
+
+/// Independent exact product verification of decimal factors reported by PARI.
+pub fn verify_product(bytes: &[u8], terms: &[(String,u32)]) -> bool {
+    if bytes.len()>256 || bytes.iter().all(|&b|b==0) {return false;}
+    let mut product=Z::bytes(&[1]);
+    for (p,e) in terms {
+        if *e==0 || *e>2048 || p.len()>617 || !p.bytes().all(|b|b.is_ascii_digit()) {return false;}
+        let mut q=Z::new();
+        let Ok(s)=std::ffi::CString::new(p.as_str()) else {return false;};
+        if unsafe{__gmpz_set_str(&mut q.0,s.as_ptr(),10)}!=0 || q.is(0)||q.is(1){return false;}
+        for _ in 0..*e {
+            let ptr=&mut product.0 as *mut Raw;
+            unsafe{__gmpz_mul(ptr,ptr,&q.0);}
+            if unsafe{__gmpz_sizeinbase(&product.0,2)}>2048{return false;}
+        }
+    }
+    product.decimal()==Z::bytes(bytes).decimal()
 }
 
 #[cfg(test)]
