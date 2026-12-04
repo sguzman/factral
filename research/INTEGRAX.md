@@ -1,0 +1,4 @@
+# Prior work — initial audit
+Source: https://github.com/sguzman/integrax/tree/cf4e4576f25818ab50bb0e44a96402ab595a37cb
+Read STATE.md and src/bin/factor_survey.rs; source code inspected, not copied. factor_survey implements grouped modular residues and bounded prime-power valuations, with partial-only output. Reimplement small clean interfaces or preserve applicable licensing if migrating code; IntegraX has a competition-restricted current license and historical MIT grants. Do not assume all files are MIT.
+STATE reports E0142 product-tree 2.83x slower, E0143 all-children ~7x slower, E0156 tree 8.27x slower, E0158 local tree 6.23x slower; E0165 congruence predictions matched divisibility but E0166 added no final factor. These are prior reports, not reproduced by Factral. They motivate flat controls and cost accounting, not conclusions about factoring arbitrary integers. C01 must map implementations and reproduce on small objects, not rerun enwik9.
