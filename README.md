@@ -5,6 +5,6 @@ Start with [STATE](STATE.md), [campaigns](research/CAMPAIGNS.md), [protocol](res
 
 ```sh
 nix develop -c cargo test --locked
-nix develop -c cargo run --locked -- survey fixtures/tiny.xml
+nix develop -c cargo run --locked --bin factral -- survey fixtures/tiny.xml
 ```
 The bootstrap survey returns exact divisibility checks for small primes, not a complete factorization. GitHub Actions is the primary execution environment. MIT license retained.

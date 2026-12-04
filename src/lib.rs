@@ -1,4 +1,6 @@
 //! Exact modular arithmetic on arbitrary-length byte integers.
+#[cfg(all(target_os = "linux", target_pointer_width = "64"))]
+pub mod big;
 pub fn residue(bytes: &[u8], modulus: u64) -> Option<u64> {
     if modulus == 0 {
         return None;

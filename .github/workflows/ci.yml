@@ -23,7 +23,9 @@ jobs:
       - name: Small object smoke
         run: |
           mkdir -p smoke
-          nix develop --no-update-lock-file -c bash -e -o pipefail -c 'cargo run --locked -- survey fixtures/tiny.xml | tee smoke/xml.txt; cargo run --locked -- survey fixtures/tiny.html | tee smoke/html.txt'
+          nix develop --no-update-lock-file -c bash -e -o pipefail -c 'cargo run --locked --bin factral -- survey fixtures/tiny.xml | tee smoke/xml.txt; cargo run --locked --bin factral -- survey fixtures/tiny.html | tee smoke/html.txt'
+      - name: Independent PARI verification
+        run: nix develop --no-update-lock-file -c bash -e -o pipefail -c 'cargo run --locked --bin c02 | tee smoke/c02.txt'
       - uses: actions/upload-artifact@v4
         with:
           name: smoke-results
