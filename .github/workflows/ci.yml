@@ -29,7 +29,7 @@ jobs:
       - name: Bounded direct factorization baseline
         run: nix develop --no-update-lock-file -c bash -e -o pipefail -c 'cargo run --release --locked --bin baseline | tee smoke/baseline.txt'
       - name: C08 synthetic integer pilot
-        run: nix develop --no-update-lock-file -c bash -e -o pipefail -c 'cargo run --release --locked --bin c08 | tee smoke/c08.txt'
+        run: nix develop --no-update-lock-file -c bash -e -o pipefail -c 'cargo run --release --locked --bin c08_p02 | tee smoke/c08-p02.txt'
       - uses: actions/upload-artifact@v4
         with:
           name: smoke-results
