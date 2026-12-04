@@ -28,8 +28,8 @@ jobs:
         run: nix develop --no-update-lock-file -c bash -e -o pipefail -c 'cargo run --locked --bin c02 | tee smoke/c02.txt'
       - name: Bounded direct factorization baseline
         run: nix develop --no-update-lock-file -c bash -e -o pipefail -c 'cargo run --release --locked --bin baseline | tee smoke/baseline.txt'
-      - name: C06 lookup optimization ablation
-        run: nix develop --no-update-lock-file -c bash -e -o pipefail -c 'cargo run --release --locked --bin c06 | tee smoke/c06.txt'
+      - name: C07 bounded scaling screen
+        run: nix develop --no-update-lock-file -c bash -e -o pipefail -c 'cargo run --release --locked --bin c07 | tee smoke/c07.txt'
       - uses: actions/upload-artifact@v4
         with:
           name: smoke-results
