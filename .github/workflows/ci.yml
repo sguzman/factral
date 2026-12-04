@@ -26,6 +26,8 @@ jobs:
           nix develop --no-update-lock-file -c bash -e -o pipefail -c 'cargo run --locked --bin factral -- survey fixtures/tiny.xml | tee smoke/xml.txt; cargo run --locked --bin factral -- survey fixtures/tiny.html | tee smoke/html.txt'
       - name: Independent PARI verification
         run: nix develop --no-update-lock-file -c bash -e -o pipefail -c 'cargo run --locked --bin c02 | tee smoke/c02.txt'
+      - name: Bounded direct factorization baseline
+        run: nix develop --no-update-lock-file -c bash -e -o pipefail -c 'cargo run --release --locked --bin baseline | tee smoke/baseline.txt'
       - uses: actions/upload-artifact@v4
         with:
           name: smoke-results
