@@ -1,4 +1,3 @@
 # State — 2026-12-04
-Scope: hierarchical factorization of small objects and synthetic integers; compression excluded. Bootstrap includes Rust byte arithmetic, fixture and tests, Nix shell and campaign protocol. CI verification is pending at authoring time; consult Actions for actual status. No experimental speedup measured yet.
-
-Next: verify bootstrap CI, then C01 source/provenance audit and C02 exact arbitrary-precision factorization/independent verification. C03 requires both gates. See research/CAMPAIGNS.md. Do not re-bootstrap on resume.
+C00 bootstrap persisted; first CI run 47417503408 was queued on last inspection. C01 pinned source map and tiny XML congruence reproduction test added; execution gate pending. No speedup measured. See research/C01.md and research/CAMPAIGNS.md.
+Next: inspect latest CI once; if green record C00/C01 results (run C01 with --nocapture for counts when needed), then implement C02 GMP exact arithmetic and independent PARI verification. If queued, proceed with C02 implementation rather than repeatedly polling; do not claim gates passed. No large dataset or source migration. Medium reasoning.
