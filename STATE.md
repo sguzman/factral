@@ -1,2 +1,2 @@
 # State — 2026-12-04
-C00–C03 closed. C04-P01 passed 48/48; no meaningful speedup, inherited primes <=17. Results in results/C04-P01.md. C04-P02 seeded random partition and independent GMP product verification implemented, CI pending. Next inspect run, record results and close C04 if verification succeeds; proceed C05 cross-object inventory. No general factoring speedup established. Medium reasoning.
+C00–C04 closed. C04-P02 passed run 47440310186; 48/48 complete, independent GMP product checks, no meaningful speedup. C05-P01 disjoint training/held-out inventory opportunity pilot implemented, CI pending. Next inspect results, then matched random/child inventory and direct residual baseline with cold/warm accounting. No general speedup established. Medium reasoning.
