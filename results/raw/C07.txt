@@ -1,0 +1,34 @@
+# run 47448293327, job 145443271345
+2026-12-04T23:38:38.6846485Z C07 inventory=135
+2026-12-04T23:38:38.6847538Z C07 width=64 id=0 kind=xml direct200_ms=17 inventory200_ms=16 base_bits=502 residual_bits=502 direct_complete=0 inventory_complete=0
+2026-12-04T23:38:38.6849052Z C07 width=64 id=0 kind=random direct200_ms=16 inventory200_ms=17 base_bits=499 residual_bits=499 direct_complete=0 inventory_complete=0
+2026-12-04T23:38:38.6850492Z C07 width=64 id=1 kind=xml direct200_ms=16 inventory200_ms=17 base_bits=470 residual_bits=470 direct_complete=0 inventory_complete=0
+2026-12-04T23:38:38.6851564Z C07 width=64 id=1 kind=random direct200_ms=17 inventory200_ms=17 base_bits=476 residual_bits=476 direct_complete=0 inventory_complete=0
+2026-12-04T23:38:38.6852409Z C07 width=64 id=2 kind=xml direct200_ms=16 inventory200_ms=17 base_bits=494 residual_bits=494 direct_complete=0 inventory_complete=0
+2026-12-04T23:38:38.6853273Z C07 width=64 id=2 kind=random direct200_ms=16 inventory200_ms=17 base_bits=500 residual_bits=500 direct_complete=0 inventory_complete=0
+2026-12-04T23:38:38.6854356Z C07 width=64 id=3 kind=xml direct200_ms=16 inventory200_ms=17 base_bits=499 residual_bits=499 direct_complete=0 inventory_complete=0
+2026-12-04T23:38:38.6855235Z C07 width=64 id=3 kind=random direct200_ms=16 inventory200_ms=17 base_bits=508 residual_bits=508 direct_complete=0 inventory_complete=0
+2026-12-04T23:38:38.6856067Z C07 width=64 id=4 kind=xml direct200_ms=16 inventory200_ms=17 base_bits=502 residual_bits=502 direct_complete=0 inventory_complete=0
+2026-12-04T23:38:38.6856900Z C07 width=64 id=4 kind=random direct200_ms=17 inventory200_ms=17 base_bits=496 residual_bits=496 direct_complete=0 inventory_complete=0
+2026-12-04T23:38:38.6857728Z C07 width=64 id=5 kind=xml direct200_ms=16 inventory200_ms=17 base_bits=509 residual_bits=509 direct_complete=0 inventory_complete=0
+2026-12-04T23:38:38.6858555Z C07 width=64 id=5 kind=random direct200_ms=16 inventory200_ms=16 base_bits=501 residual_bits=501 direct_complete=0 inventory_complete=0
+2026-12-04T23:38:38.6859349Z C07 width=64 id=6 kind=xml direct200_ms=16 inventory200_ms=17 base_bits=487 residual_bits=487 direct_complete=0 inventory_complete=0
+2026-12-04T23:38:38.6860171Z C07 width=64 id=6 kind=random direct200_ms=16 inventory200_ms=17 base_bits=482 residual_bits=482 direct_complete=0 inventory_complete=0
+2026-12-04T23:38:38.6861217Z C07 width=64 id=7 kind=xml direct200_ms=16 inventory200_ms=17 base_bits=503 residual_bits=503 direct_complete=0 inventory_complete=0
+2026-12-04T23:38:38.6862014Z C07 width=64 id=7 kind=random direct200_ms=16 inventory200_ms=17 base_bits=488 residual_bits=488 direct_complete=0 inventory_complete=0
+2026-12-04T23:38:38.6862825Z C07 width=128 id=0 kind=xml direct200_ms=18 inventory200_ms=19 base_bits=1019 residual_bits=1019 direct_complete=0 inventory_complete=0
+2026-12-04T23:38:38.6863865Z C07 width=128 id=0 kind=random direct200_ms=18 inventory200_ms=19 base_bits=1013 residual_bits=1013 direct_complete=0 inventory_complete=0
+2026-12-04T23:38:38.6864898Z C07 width=128 id=1 kind=xml direct200_ms=18 inventory200_ms=19 base_bits=1018 residual_bits=1018 direct_complete=0 inventory_complete=0
+2026-12-04T23:38:38.6865727Z C07 width=128 id=1 kind=random direct200_ms=18 inventory200_ms=18 base_bits=1021 residual_bits=1021 direct_complete=0 inventory_complete=0
+2026-12-04T23:38:38.6866557Z C07 width=128 id=2 kind=xml direct200_ms=18 inventory200_ms=18 base_bits=1021 residual_bits=1021 direct_complete=0 inventory_complete=0
+2026-12-04T23:38:38.6867367Z C07 width=128 id=2 kind=random direct200_ms=18 inventory200_ms=19 base_bits=1012 residual_bits=1012 direct_complete=0 inventory_complete=0
+2026-12-04T23:38:38.6868186Z C07 width=128 id=3 kind=xml direct200_ms=18 inventory200_ms=19 base_bits=1017 residual_bits=1017 direct_complete=0 inventory_complete=0
+2026-12-04T23:38:38.6868998Z C07 width=128 id=3 kind=random direct200_ms=18 inventory200_ms=19 base_bits=1005 residual_bits=1005 direct_complete=0 inventory_complete=0
+2026-12-04T23:38:38.6869818Z C07 width=128 id=4 kind=xml direct200_ms=18 inventory200_ms=19 base_bits=1005 residual_bits=1005 direct_complete=0 inventory_complete=0
+2026-12-04T23:38:38.6870639Z C07 width=128 id=4 kind=random direct200_ms=18 inventory200_ms=19 base_bits=1018 residual_bits=1018 direct_complete=0 inventory_complete=0
+2026-12-04T23:38:38.6871478Z C07 width=128 id=5 kind=xml direct200_ms=18 inventory200_ms=19 base_bits=1017 residual_bits=1017 direct_complete=0 inventory_complete=0
+2026-12-04T23:38:38.6872304Z C07 width=128 id=5 kind=random direct200_ms=18 inventory200_ms=19 base_bits=1003 residual_bits=1003 direct_complete=0 inventory_complete=0
+2026-12-04T23:38:38.6873122Z C07 width=128 id=6 kind=xml direct200_ms=18 inventory200_ms=18 base_bits=1021 residual_bits=1021 direct_complete=0 inventory_complete=0
+2026-12-04T23:38:38.6874792Z C07 width=128 id=6 kind=random direct200_ms=18 inventory200_ms=19 base_bits=1019 residual_bits=1019 direct_complete=0 inventory_complete=0
+2026-12-04T23:38:38.6876330Z C07 width=128 id=7 kind=xml direct200_ms=18 inventory200_ms=19 base_bits=1020 residual_bits=1020 direct_complete=0 inventory_complete=0
+2026-12-04T23:38:38.6877510Z C07 width=128 id=7 kind=random direct200_ms=18 inventory200_ms=19 base_bits=1013 residual_bits=1013 direct_complete=0 inventory_complete=0

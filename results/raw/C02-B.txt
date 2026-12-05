@@ -1,0 +1,8 @@
+# run 47423758093, job 145358776515
+2026-12-04T20:57:51.8375599Z id=one bytes=1 elapsed_us=21683 status=verified complete=true result="1\nmatrix(0,2)\nVERIFIED\n"
+2026-12-04T20:57:51.8588184Z id=known3090 bytes=2 elapsed_us=21265 status=verified complete=true result="3090\n[2, 1; 3, 1; 5, 1; 103, 1]\nVERIFIED\n"
+2026-12-04T20:57:51.8799096Z id=semiprime32 bytes=8 elapsed_us=21065 status=verified complete=true result="4292870399\n[65519, 1; 65521, 1]\nVERIFIED\n"
+2026-12-04T20:57:51.9008745Z id=semiprime60 bytes=8 elapsed_us=20930 status=verified complete=true result="1000000016000000063\n[1000000007, 1; 1000000009, 1]\nVERIFIED\n"
+2026-12-04T20:57:51.9224348Z id=xml8 bytes=8 elapsed_us=21563 status=verified complete=true result="4355612170804752958\n[2, 1; 87803, 1; 4176727, 1; 5938459, 1]\nVERIFIED\n"
+2026-12-04T20:57:52.0272390Z id=xml_nested bytes=26 elapsed_us=104720 status=verified complete=true result="97133398280796539609573490039240655593584608932766983872724490\n[2, 1; 5, 1; 11, 1; 5059, 1; 10891, 1; 383286593, 1; 5195864984177227, 1; 8047518335935036888914541801, 1]\nVERIFIED\n"
+2026-12-04T20:57:53.2033060Z id=html_nested bytes=30 elapsed_us=1176018 status=verified complete=true result="416811881907167724463748969924987037110303353982356108004157867490164234\n[2, 1; 3, 1; 1321, 1; 367547, 1; 78440386174040593, 1; 27876837875008497451, 1; 65431956735262505215021879, 1]\nVERIFIED\n"

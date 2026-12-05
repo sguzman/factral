@@ -1,0 +1,34 @@
+# run 47447904745, job 145441943098
+2026-12-04T23:35:40.0098140Z C06 inventory=184 groups=12 fullbuild_ms=0 groupbuild_ms=0
+2026-12-04T23:35:40.0098855Z C06 id=64 full_ms=1 grouped_ms=8 flat_ms=63 base_bits=83 residual_bits=75
+2026-12-04T23:35:40.0099243Z C06 id=65 full_ms=1 grouped_ms=7 flat_ms=64 base_bits=80 residual_bits=80
+2026-12-04T23:35:40.0099604Z C06 id=66 full_ms=1 grouped_ms=6 flat_ms=63 base_bits=82 residual_bits=82
+2026-12-04T23:35:40.0100000Z C06 id=67 full_ms=1 grouped_ms=7 flat_ms=64 base_bits=72 residual_bits=72
+2026-12-04T23:35:40.0100348Z C06 id=68 full_ms=1 grouped_ms=7 flat_ms=63 base_bits=82 residual_bits=82
+2026-12-04T23:35:40.0100704Z C06 id=69 full_ms=0 grouped_ms=6 flat_ms=63 base_bits=84 residual_bits=84
+2026-12-04T23:35:40.0101079Z C06 id=70 full_ms=1 grouped_ms=7 flat_ms=63 base_bits=80 residual_bits=80
+2026-12-04T23:35:40.0101430Z C06 id=71 full_ms=1 grouped_ms=7 flat_ms=63 base_bits=81 residual_bits=81
+2026-12-04T23:35:40.0101837Z C06 id=72 full_ms=1 grouped_ms=7 flat_ms=63 base_bits=84 residual_bits=84
+2026-12-04T23:35:40.0102188Z C06 id=73 full_ms=1 grouped_ms=7 flat_ms=63 base_bits=85 residual_bits=85
+2026-12-04T23:35:40.0102525Z C06 id=74 full_ms=1 grouped_ms=7 flat_ms=63 base_bits=82 residual_bits=82
+2026-12-04T23:35:40.0102896Z C06 id=75 full_ms=1 grouped_ms=7 flat_ms=63 base_bits=78 residual_bits=78
+2026-12-04T23:35:40.0103239Z C06 id=76 full_ms=1 grouped_ms=7 flat_ms=63 base_bits=85 residual_bits=85
+2026-12-04T23:35:40.0103601Z C06 id=77 full_ms=1 grouped_ms=7 flat_ms=63 base_bits=77 residual_bits=77
+2026-12-04T23:35:40.0104017Z C06 id=78 full_ms=1 grouped_ms=8 flat_ms=64 base_bits=73 residual_bits=65
+2026-12-04T23:35:40.0104358Z C06 id=79 full_ms=2 grouped_ms=7 flat_ms=64 base_bits=76 residual_bits=69
+2026-12-04T23:35:40.0104732Z C06 id=80 full_ms=1 grouped_ms=7 flat_ms=64 base_bits=77 residual_bits=77
+2026-12-04T23:35:40.0105153Z C06 id=81 full_ms=1 grouped_ms=6 flat_ms=63 base_bits=73 residual_bits=73
+2026-12-04T23:35:40.0105507Z C06 id=82 full_ms=1 grouped_ms=7 flat_ms=64 base_bits=75 residual_bits=75
+2026-12-04T23:35:40.0105869Z C06 id=83 full_ms=1 grouped_ms=7 flat_ms=63 base_bits=80 residual_bits=80
+2026-12-04T23:35:40.0106221Z C06 id=84 full_ms=2 grouped_ms=8 flat_ms=63 base_bits=80 residual_bits=73
+2026-12-04T23:35:40.0106585Z C06 id=85 full_ms=1 grouped_ms=7 flat_ms=63 base_bits=81 residual_bits=81
+2026-12-04T23:35:40.0106973Z C06 id=86 full_ms=1 grouped_ms=8 flat_ms=62 base_bits=85 residual_bits=85
+2026-12-04T23:35:40.0107583Z C06 id=87 full_ms=1 grouped_ms=7 flat_ms=62 base_bits=78 residual_bits=78
+2026-12-04T23:35:40.0108096Z C06 id=88 full_ms=1 grouped_ms=7 flat_ms=63 base_bits=82 residual_bits=82
+2026-12-04T23:35:40.0108808Z C06 id=89 full_ms=1 grouped_ms=7 flat_ms=62 base_bits=81 residual_bits=81
+2026-12-04T23:35:40.0109342Z C06 id=90 full_ms=1 grouped_ms=7 flat_ms=64 base_bits=81 residual_bits=81
+2026-12-04T23:35:40.0109742Z C06 id=91 full_ms=1 grouped_ms=7 flat_ms=62 base_bits=81 residual_bits=81
+2026-12-04T23:35:40.0110091Z C06 id=92 full_ms=1 grouped_ms=7 flat_ms=63 base_bits=81 residual_bits=81
+2026-12-04T23:35:40.0110598Z C06 id=93 full_ms=1 grouped_ms=7 flat_ms=62 base_bits=79 residual_bits=79
+2026-12-04T23:35:40.0110960Z C06 id=94 full_ms=1 grouped_ms=7 flat_ms=63 base_bits=85 residual_bits=85
+2026-12-04T23:35:40.0111336Z C06 id=95 full_ms=1 grouped_ms=7 flat_ms=62 base_bits=85 residual_bits=85

@@ -1,0 +1,18 @@
+# run 47444358540, job 145429898978
+2026-12-04T23:09:48.5284392Z C05 inventory_size=42 build_ms=4
+2026-12-04T23:09:48.5284994Z C05 id=16 root_bits=71 residual_bits=71 flat_ms=0 batch_ms=0 hits=[]
+2026-12-04T23:09:48.5285296Z C05 id=17 root_bits=81 residual_bits=81 flat_ms=0 batch_ms=0 hits=[]
+2026-12-04T23:09:48.5285536Z C05 id=18 root_bits=84 residual_bits=84 flat_ms=0 batch_ms=0 hits=[]
+2026-12-04T23:09:48.5285766Z C05 id=19 root_bits=85 residual_bits=85 flat_ms=0 batch_ms=0 hits=[]
+2026-12-04T23:09:48.5285994Z C05 id=20 root_bits=79 residual_bits=79 flat_ms=0 batch_ms=0 hits=[]
+2026-12-04T23:09:48.5286231Z C05 id=21 root_bits=77 residual_bits=77 flat_ms=0 batch_ms=0 hits=[]
+2026-12-04T23:09:48.5286479Z C05 id=22 root_bits=85 residual_bits=85 flat_ms=0 batch_ms=0 hits=[]
+2026-12-04T23:09:48.5286718Z C05 id=23 root_bits=85 residual_bits=85 flat_ms=0 batch_ms=0 hits=[]
+2026-12-04T23:09:48.5286949Z C05 id=24 root_bits=78 residual_bits=78 flat_ms=0 batch_ms=0 hits=[]
+2026-12-04T23:09:48.5287182Z C05 id=25 root_bits=83 residual_bits=83 flat_ms=0 batch_ms=0 hits=[]
+2026-12-04T23:09:48.5287414Z C05 id=26 root_bits=79 residual_bits=79 flat_ms=0 batch_ms=0 hits=[]
+2026-12-04T23:09:48.5287751Z C05 id=27 root_bits=78 residual_bits=78 flat_ms=0 batch_ms=0 hits=[]
+2026-12-04T23:09:48.5288102Z C05 id=28 root_bits=85 residual_bits=85 flat_ms=0 batch_ms=0 hits=[]
+2026-12-04T23:09:48.5288455Z C05 id=29 root_bits=76 residual_bits=76 flat_ms=0 batch_ms=0 hits=[]
+2026-12-04T23:09:48.5288813Z C05 id=30 root_bits=79 residual_bits=79 flat_ms=0 batch_ms=0 hits=[]
+2026-12-04T23:09:48.5289181Z C05 id=31 root_bits=82 residual_bits=82 flat_ms=0 batch_ms=0 hits=[]
